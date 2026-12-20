@@ -1,0 +1,12 @@
+streamlit>=1.40
+smartapi-python
+logzero
+pyotp
+websocket-client
+yfinance
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+lightgbm
